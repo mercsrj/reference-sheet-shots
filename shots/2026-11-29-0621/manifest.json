@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-29-0621",
+  "items": [
+    {
+      "id": "dsdginc-com",
+      "url": "https://www.dsdginc.com/",
+      "hero": null,
+      "full": null,
+      "ok": false,
+      "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.dsdginc.com/\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "id": "cooperbuild-com",
+      "url": "https://cooperbuild.com/",
+      "hero": "shots/2026-11-29-0621/cooperbuild-com-hero.jpg",
+      "full": "shots/2026-11-29-0621/cooperbuild-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "work-ac",
+      "url": "https://work.ac/",
+      "hero": "shots/2026-11-29-0621/work-ac-hero.jpg",
+      "full": "shots/2026-11-29-0621/work-ac-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "conwest-com",
+      "url": "https://conwest.com/",
+      "hero": "shots/2026-11-29-0621/conwest-com-hero.jpg",
+      "full": "shots/2026-11-29-0621/conwest-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "pedagogiaparma-it",
+      "url": "https://pedagogiaparma.it/en/",
+      "hero": "shots/2026-11-29-0621/pedagogiaparma-it-hero.jpg",
+      "full": "shots/2026-11-29-0621/pedagogiaparma-it-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "arboresens-fr",
+      "url": "https://arboresens.fr/",
+      "hero": "shots/2026-11-29-0621/arboresens-fr-hero.jpg",
+      "full": "shots/2026-11-29-0621/arboresens-fr-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "instituteforpostnaturalstudies-org",
+      "url": "https://www.instituteforpostnaturalstudies.org/",
+      "hero": "shots/2026-11-29-0621/instituteforpostnaturalstudies-org-hero.jpg",
+      "full": "shots/2026-11-29-0621/instituteforpostnaturalstudies-org-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "typedarkroom-com",
+      "url": "https://typedarkroom.com/",
+      "hero": "shots/2026-11-29-0621/typedarkroom-com-hero.jpg",
+      "full": "shots/2026-11-29-0621/typedarkroom-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
