@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-30-0621",
+  "items": [
+    {
+      "id": "cbaarchitects-com",
+      "url": "https://www.cbaarchitects.com/",
+      "hero": "shots/2026-11-30-0621/cbaarchitects-com-hero.jpg",
+      "full": "shots/2026-11-30-0621/cbaarchitects-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "stiles-com",
+      "url": "https://www.stiles.com/",
+      "hero": "shots/2026-11-30-0621/stiles-com-hero.jpg",
+      "full": "shots/2026-11-30-0621/stiles-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "montalbaarchitects-com",
+      "url": "https://www.montalbaarchitects.com/",
+      "hero": "shots/2026-11-30-0621/montalbaarchitects-com-hero.jpg",
+      "full": "shots/2026-11-30-0621/montalbaarchitects-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "neilkelly-com",
+      "url": "https://www.neilkelly.com/",
+      "hero": "shots/2026-11-30-0621/neilkelly-com-hero.jpg",
+      "full": "shots/2026-11-30-0621/neilkelly-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "hamol-studio",
+      "url": "https://hamol.studio/",
+      "hero": "shots/2026-11-30-0621/hamol-studio-hero.jpg",
+      "full": "shots/2026-11-30-0621/hamol-studio-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "maisonmg-events",
+      "url": "https://www.maisonmg.events/en/",
+      "hero": "shots/2026-11-30-0621/maisonmg-events-hero.jpg",
+      "full": "shots/2026-11-30-0621/maisonmg-events-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "designluno-com",
+      "url": "https://designluno.com/",
+      "hero": "shots/2026-11-30-0621/designluno-com-hero.jpg",
+      "full": "shots/2026-11-30-0621/designluno-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "singularitygroup-nl",
+      "url": "https://singularitygroup.nl/en/",
+      "hero": "shots/2026-11-30-0621/singularitygroup-nl-hero.jpg",
+      "full": "shots/2026-11-30-0621/singularitygroup-nl-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
