@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-01-0621",
+  "items": [
+    {
+      "id": "luispons-com",
+      "url": "https://www.luispons.com/",
+      "hero": "shots/2026-12-01-0621/luispons-com-hero.jpg",
+      "full": "shots/2026-12-01-0621/luispons-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "infinity9-com",
+      "url": "https://infinity9.com",
+      "hero": "shots/2026-12-01-0621/infinity9-com-hero.jpg",
+      "full": "shots/2026-12-01-0621/infinity9-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "hwkn-com",
+      "url": "https://hwkn.com/",
+      "hero": "shots/2026-12-01-0621/hwkn-com-hero.jpg",
+      "full": "shots/2026-12-01-0621/hwkn-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "stemariestudio-com",
+      "url": "https://www.stemariestudio.com",
+      "hero": "shots/2026-12-01-0621/stemariestudio-com-hero.jpg",
+      "full": "shots/2026-12-01-0621/stemariestudio-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "raggededge-com",
+      "url": "https://raggededge.com/",
+      "hero": "shots/2026-12-01-0621/raggededge-com-hero.jpg",
+      "full": "shots/2026-12-01-0621/raggededge-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "intraprenoer-de",
+      "url": "https://intraprenoer.de/en/",
+      "hero": "shots/2026-12-01-0621/intraprenoer-de-hero.jpg",
+      "full": "shots/2026-12-01-0621/intraprenoer-de-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "experimentaljetset-nl",
+      "url": "https://www.experimentaljetset.nl/",
+      "hero": "shots/2026-12-01-0621/experimentaljetset-nl-hero.jpg",
+      "full": "shots/2026-12-01-0621/experimentaljetset-nl-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "meraia-it",
+      "url": "https://meraia.it/en/",
+      "hero": "shots/2026-12-01-0621/meraia-it-hero.jpg",
+      "full": "shots/2026-12-01-0621/meraia-it-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
