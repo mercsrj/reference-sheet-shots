@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-01-0631",
+  "items": [
+    {
+      "id": "refokus-com",
+      "url": "https://www.refokus.com/",
+      "hero": "shots/2026-12-01-0631/refokus-com-hero.jpg",
+      "full": "shots/2026-12-01-0631/refokus-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
