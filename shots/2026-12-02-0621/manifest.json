@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-02-0621",
+  "items": [
+    {
+      "id": "willissmith-com",
+      "url": "https://www.willissmith.com/",
+      "hero": "shots/2026-12-02-0621/willissmith-com-hero.jpg",
+      "full": "shots/2026-12-02-0621/willissmith-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "parkstudio-co",
+      "url": "https://parkstudio.co/",
+      "hero": "shots/2026-12-02-0621/parkstudio-co-hero.jpg",
+      "full": "shots/2026-12-02-0621/parkstudio-co-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "officekgdvs-com",
+      "url": "https://www.officekgdvs.com/",
+      "hero": "shots/2026-12-02-0621/officekgdvs-com-hero.jpg",
+      "full": "shots/2026-12-02-0621/officekgdvs-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "6a-co-uk",
+      "url": "https://www.6a.co.uk/",
+      "hero": "shots/2026-12-02-0621/6a-co-uk-hero.jpg",
+      "full": "shots/2026-12-02-0621/6a-co-uk-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "psychoactive-co-nz",
+      "url": "https://www.psychoactive.co.nz/",
+      "hero": "shots/2026-12-02-0621/psychoactive-co-nz-hero.jpg",
+      "full": "shots/2026-12-02-0621/psychoactive-co-nz-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "lundgrenlindqvist-se",
+      "url": "https://www.lundgrenlindqvist.se/",
+      "hero": "shots/2026-12-02-0621/lundgrenlindqvist-se-hero.jpg",
+      "full": "shots/2026-12-02-0621/lundgrenlindqvist-se-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "buildinamsterdam-com",
+      "url": "https://www.buildinamsterdam.com/",
+      "hero": "shots/2026-12-02-0621/buildinamsterdam-com-hero.jpg",
+      "full": "shots/2026-12-02-0621/buildinamsterdam-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "hotelesencia-com",
+      "url": "https://www.hotelesencia.com/",
+      "hero": "shots/2026-12-02-0621/hotelesencia-com-hero.jpg",
+      "full": "shots/2026-12-02-0621/hotelesencia-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
