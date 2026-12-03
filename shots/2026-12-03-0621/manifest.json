@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-03-0621",
+  "items": [
+    {
+      "id": "spechtnovak-com",
+      "url": "https://spechtnovak.com/",
+      "hero": "shots/2026-12-03-0621/spechtnovak-com-hero.jpg",
+      "full": "shots/2026-12-03-0621/spechtnovak-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "beharfont-com",
+      "url": "https://www.beharfont.com/",
+      "hero": "shots/2026-12-03-0621/beharfont-com-hero.jpg",
+      "full": "shots/2026-12-03-0621/beharfont-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "claytonkorte-com",
+      "url": "https://claytonkorte.com/",
+      "hero": "shots/2026-12-03-0621/claytonkorte-com-hero.jpg",
+      "full": "shots/2026-12-03-0621/claytonkorte-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "alterstudio-net",
+      "url": "https://alterstudio.net/",
+      "hero": "shots/2026-12-03-0621/alterstudio-net-hero.jpg",
+      "full": "shots/2026-12-03-0621/alterstudio-net-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "area17-com",
+      "url": "https://area17.com/",
+      "hero": "shots/2026-12-03-0621/area17-com-hero.jpg",
+      "full": "shots/2026-12-03-0621/area17-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "vitsoe-com",
+      "url": "https://www.vitsoe.com/us",
+      "hero": "shots/2026-12-03-0621/vitsoe-com-hero.jpg",
+      "full": "shots/2026-12-03-0621/vitsoe-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "kolfest-bermet-design",
+      "url": "https://kolfest.bermet.design/",
+      "hero": "shots/2026-12-03-0621/kolfest-bermet-design-hero.jpg",
+      "full": "shots/2026-12-03-0621/kolfest-bermet-design-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "wolffolins-com",
+      "url": "https://www.wolffolins.com/",
+      "hero": "shots/2026-12-03-0621/wolffolins-com-hero.jpg",
+      "full": "shots/2026-12-03-0621/wolffolins-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
