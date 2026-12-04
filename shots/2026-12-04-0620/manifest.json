@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-04-0620",
+  "items": [
+    {
+      "id": "embankment8-com",
+      "url": "https://www.embankment8.com/en/",
+      "hero": "shots/2026-12-04-0620/embankment8-com-hero.jpg",
+      "full": "shots/2026-12-04-0620/embankment8-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroRetries": 3,
+      "heroBlank": true
+    },
+    {
+      "id": "brooksandfreund-com",
+      "url": "https://brooksandfreund.com/",
+      "hero": "shots/2026-12-04-0620/brooksandfreund-com-hero.jpg",
+      "full": "shots/2026-12-04-0620/brooksandfreund-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "andreadiego-es",
+      "url": "https://www.andreadiego.es/",
+      "hero": "shots/2026-12-04-0620/andreadiego-es-hero.jpg",
+      "full": "shots/2026-12-04-0620/andreadiego-es-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "ysg-studio",
+      "url": "https://ysg.studio/",
+      "hero": "shots/2026-12-04-0620/ysg-studio-hero.jpg",
+      "full": "shots/2026-12-04-0620/ysg-studio-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "gosparrow-ca",
+      "url": "https://gosparrow.ca/en/",
+      "hero": "shots/2026-12-04-0620/gosparrow-ca-hero.jpg",
+      "full": "shots/2026-12-04-0620/gosparrow-ca-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "livedgap-com",
+      "url": "https://livedgap.com",
+      "hero": "shots/2026-12-04-0620/livedgap-com-hero.jpg",
+      "full": "shots/2026-12-04-0620/livedgap-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "koesia-it",
+      "url": "https://koesia.it/",
+      "hero": "shots/2026-12-04-0620/koesia-it-hero.jpg",
+      "full": "shots/2026-12-04-0620/koesia-it-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "ankrahebergement-ca",
+      "url": "https://ankrahebergement.ca",
+      "hero": "shots/2026-12-04-0620/ankrahebergement-ca-hero.jpg",
+      "full": "shots/2026-12-04-0620/ankrahebergement-ca-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
