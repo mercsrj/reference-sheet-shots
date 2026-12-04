@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-04-0627",
+  "items": [
+    {
+      "id": "lwhomes-com",
+      "url": "https://lwhomes.com/",
+      "hero": "shots/2026-12-04-0627/lwhomes-com-hero.jpg",
+      "full": "shots/2026-12-04-0627/lwhomes-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "urbansites-com",
+      "url": "https://urbansites.com/",
+      "hero": "shots/2026-12-04-0627/urbansites-com-hero.jpg",
+      "full": "shots/2026-12-04-0627/urbansites-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "bosaproperties-com",
+      "url": "https://bosaproperties.com/",
+      "hero": "shots/2026-12-04-0627/bosaproperties-com-hero.jpg",
+      "full": "shots/2026-12-04-0627/bosaproperties-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
