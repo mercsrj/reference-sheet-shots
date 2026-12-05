@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-05-0621",
+  "items": [
+    {
+      "id": "groharch-com",
+      "url": "https://groharch.com/",
+      "hero": "shots/2026-12-05-0621/groharch-com-hero.jpg",
+      "full": "shots/2026-12-05-0621/groharch-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "fatkin-co-uk",
+      "url": "https://www.fatkin.co.uk/",
+      "hero": "shots/2026-12-05-0621/fatkin-co-uk-hero.jpg",
+      "full": "shots/2026-12-05-0621/fatkin-co-uk-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "dvele-com",
+      "url": "https://www.dvele.com/",
+      "hero": "shots/2026-12-05-0621/dvele-com-hero.jpg",
+      "full": "shots/2026-12-05-0621/dvele-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "bensonwood-com",
+      "url": "https://bensonwood.com/",
+      "hero": "shots/2026-12-05-0621/bensonwood-com-hero.jpg",
+      "full": "shots/2026-12-05-0621/bensonwood-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "premotio-com",
+      "url": "https://premotio.com",
+      "hero": "shots/2026-12-05-0621/premotio-com-hero.jpg",
+      "full": "shots/2026-12-05-0621/premotio-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "humanisedigital-com",
+      "url": "https://humanisedigital.com/",
+      "hero": "shots/2026-12-05-0621/humanisedigital-com-hero.jpg",
+      "full": "shots/2026-12-05-0621/humanisedigital-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "intrac-com-au",
+      "url": "https://www.intrac.com.au",
+      "hero": "shots/2026-12-05-0621/intrac-com-au-hero.jpg",
+      "full": "shots/2026-12-05-0621/intrac-com-au-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "siman-li",
+      "url": "https://www.siman.li/",
+      "hero": "shots/2026-12-05-0621/siman-li-hero.jpg",
+      "full": "shots/2026-12-05-0621/siman-li-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
