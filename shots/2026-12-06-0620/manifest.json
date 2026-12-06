@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-06-0620",
+  "items": [
+    {
+      "id": "kayelifestylehomes-com",
+      "url": "https://kayelifestylehomes.com/",
+      "hero": "shots/2026-12-06-0620/kayelifestylehomes-com-hero.jpg",
+      "full": "shots/2026-12-06-0620/kayelifestylehomes-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "som-com",
+      "url": "https://www.som.com/",
+      "hero": "shots/2026-12-06-0620/som-com-hero.jpg",
+      "full": "shots/2026-12-06-0620/som-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "turkeldesign-com",
+      "url": "https://www.turkeldesign.com/",
+      "hero": "shots/2026-12-06-0620/turkeldesign-com-hero.jpg",
+      "full": "shots/2026-12-06-0620/turkeldesign-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "dsrny-com",
+      "url": "https://dsrny.com/",
+      "hero": "shots/2026-12-06-0620/dsrny-com-hero.jpg",
+      "full": "shots/2026-12-06-0620/dsrny-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "pellucid-studio",
+      "url": "https://pellucid.studio/",
+      "hero": "shots/2026-12-06-0620/pellucid-studio-hero.jpg",
+      "full": null,
+      "ok": false,
+      "error": "page.screenshot: Timeout 30000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n",
+      "heroBlank": false
+    },
+    {
+      "id": "shahstudios-xyz",
+      "url": "https://shahstudios.xyz/",
+      "hero": "shots/2026-12-06-0620/shahstudios-xyz-hero.jpg",
+      "full": "shots/2026-12-06-0620/shahstudios-xyz-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "shackleton-com",
+      "url": "https://www.shackleton.com/",
+      "hero": "shots/2026-12-06-0620/shackleton-com-hero.jpg",
+      "full": "shots/2026-12-06-0620/shackleton-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "t-able-org",
+      "url": "https://www.t-able.org/en",
+      "hero": "shots/2026-12-06-0620/t-able-org-hero.jpg",
+      "full": "shots/2026-12-06-0620/t-able-org-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
