@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-06-0633",
+  "items": [
+    {
+      "id": "wearemucho-com",
+      "url": "https://wearemucho.com/",
+      "hero": "shots/2026-12-06-0633/wearemucho-com-hero.jpg",
+      "full": "shots/2026-12-06-0633/wearemucho-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "hey-studio",
+      "url": "https://heystudio.es/",
+      "hero": "shots/2026-12-06-0633/hey-studio-hero.jpg",
+      "full": "shots/2026-12-06-0633/hey-studio-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
