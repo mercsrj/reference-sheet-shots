@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-07-0628",
+  "items": [
+    {
+      "id": "workstead-com",
+      "url": "https://workstead.com/",
+      "hero": "shots/2026-12-07-0628/workstead-com-hero.jpg",
+      "full": "shots/2026-12-07-0628/workstead-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "studiosofield-com",
+      "url": "https://www.studiosofield.com/",
+      "hero": "shots/2026-12-07-0628/studiosofield-com-hero.jpg",
+      "full": "shots/2026-12-07-0628/studiosofield-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
