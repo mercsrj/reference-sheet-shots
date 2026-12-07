@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-07-0620",
+  "items": [
+    {
+      "id": "forsitestudio-com",
+      "url": "https://forsitestudio.com/",
+      "hero": "shots/2026-12-07-0620/forsitestudio-com-hero.jpg",
+      "full": "shots/2026-12-07-0620/forsitestudio-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "theranchmine-com",
+      "url": "https://www.theranchmine.com/",
+      "hero": "shots/2026-12-07-0620/theranchmine-com-hero.jpg",
+      "full": "shots/2026-12-07-0620/theranchmine-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "acochran-com",
+      "url": "https://www.acochran.com/",
+      "hero": "shots/2026-12-07-0620/acochran-com-hero.jpg",
+      "full": "shots/2026-12-07-0620/acochran-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "studiorodrigobuelvas-com",
+      "url": "https://studiorodrigobuelvas.com/",
+      "hero": "shots/2026-12-07-0620/studiorodrigobuelvas-com-hero.jpg",
+      "full": "shots/2026-12-07-0620/studiorodrigobuelvas-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroRetries": 3,
+      "heroBlank": true
+    },
+    {
+      "id": "thepitch-pt",
+      "url": "https://www.thepitch.pt/",
+      "hero": "shots/2026-12-07-0620/thepitch-pt-hero.jpg",
+      "full": "shots/2026-12-07-0620/thepitch-pt-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "sondertattoolondon-com",
+      "url": "https://www.sondertattoolondon.com/",
+      "hero": "shots/2026-12-07-0620/sondertattoolondon-com-hero.jpg",
+      "full": "shots/2026-12-07-0620/sondertattoolondon-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "rh-design",
+      "url": "https://www.rh.design",
+      "hero": "shots/2026-12-07-0620/rh-design-hero.jpg",
+      "full": "shots/2026-12-07-0620/rh-design-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "primal-instinct-net",
+      "url": "https://www.primal-instinct.net/",
+      "hero": "shots/2026-12-07-0620/primal-instinct-net-hero.jpg",
+      "full": "shots/2026-12-07-0620/primal-instinct-net-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
