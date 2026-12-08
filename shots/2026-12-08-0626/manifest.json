@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-08-0626",
+  "items": [
+    {
+      "id": "thefutureinblack-com",
+      "url": "https://www.thefutureinblack.com/",
+      "hero": "shots/2026-12-08-0626/thefutureinblack-com-hero.jpg",
+      "full": "shots/2026-12-08-0626/thefutureinblack-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "cactusdigitale-com",
+      "url": "https://cactusdigitale.com/",
+      "hero": "shots/2026-12-08-0626/cactusdigitale-com-hero.jpg",
+      "full": "shots/2026-12-08-0626/cactusdigitale-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "noth-in",
+      "url": "https://www.noth.in/",
+      "hero": "shots/2026-12-08-0626/noth-in-hero.jpg",
+      "full": "shots/2026-12-08-0626/noth-in-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
