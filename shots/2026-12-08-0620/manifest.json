@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-08-0620",
+  "items": [
+    {
+      "id": "kastbuild-com",
+      "url": "https://kastbuild.com/",
+      "hero": "shots/2026-12-08-0620/kastbuild-com-hero.jpg",
+      "full": "shots/2026-12-08-0620/kastbuild-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "johnpawson-com",
+      "url": "https://www.johnpawson.com/",
+      "hero": "shots/2026-12-08-0620/johnpawson-com-hero.jpg",
+      "full": "shots/2026-12-08-0620/johnpawson-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "neriandhu-com",
+      "url": "https://www.neriandhu.com/",
+      "hero": "shots/2026-12-08-0620/neriandhu-com-hero.jpg",
+      "full": "shots/2026-12-08-0620/neriandhu-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "pkarch-com",
+      "url": "https://pkarch.com/",
+      "hero": "shots/2026-12-08-0620/pkarch-com-hero.jpg",
+      "full": "shots/2026-12-08-0620/pkarch-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "rockwellgroup-com",
+      "url": "https://www.rockwellgroup.com/",
+      "hero": "shots/2026-12-08-0620/rockwellgroup-com-hero.jpg",
+      "full": "shots/2026-12-08-0620/rockwellgroup-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "kinfolk-com",
+      "url": "https://www.kinfolk.com/",
+      "hero": "shots/2026-12-08-0620/kinfolk-com-hero.jpg",
+      "full": "shots/2026-12-08-0620/kinfolk-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "universaleverything-com",
+      "url": "https://www.universaleverything.com/",
+      "hero": "shots/2026-12-08-0620/universaleverything-com-hero.jpg",
+      "full": "shots/2026-12-08-0620/universaleverything-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "dia-studio",
+      "url": "https://www.dia.studio/",
+      "hero": "shots/2026-12-08-0620/dia-studio-hero.jpg",
+      "full": "shots/2026-12-08-0620/dia-studio-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroRetries": 3,
+      "heroBlank": true
+    }
+  ]
+}
