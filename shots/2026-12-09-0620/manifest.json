@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-09-0620",
+  "items": [
+    {
+      "id": "ajaxbuilding-com",
+      "url": "https://www.ajaxbuilding.com/",
+      "hero": "shots/2026-12-09-0620/ajaxbuilding-com-hero.jpg",
+      "full": "shots/2026-12-09-0620/ajaxbuilding-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "insitestudio-com",
+      "url": "https://www.insitestudio.com/",
+      "hero": "shots/2026-12-09-0620/insitestudio-com-hero.jpg",
+      "full": "shots/2026-12-09-0620/insitestudio-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "pankow-com",
+      "url": "https://www.pankow.com/",
+      "hero": "shots/2026-12-09-0620/pankow-com-hero.jpg",
+      "full": "shots/2026-12-09-0620/pankow-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "leverarchitecture-com",
+      "url": "https://leverarchitecture.com/",
+      "hero": "shots/2026-12-09-0620/leverarchitecture-com-hero.jpg",
+      "full": "shots/2026-12-09-0620/leverarchitecture-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "format-3-co",
+      "url": "https://format-3.co/",
+      "hero": "shots/2026-12-09-0620/format-3-co-hero.jpg",
+      "full": "shots/2026-12-09-0620/format-3-co-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "avracollection-gr",
+      "url": "https://www.avracollection.gr/",
+      "hero": "shots/2026-12-09-0620/avracollection-gr-hero.jpg",
+      "full": "shots/2026-12-09-0620/avracollection-gr-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "onioncreative-studio",
+      "url": "https://www.onioncreative.studio/",
+      "hero": "shots/2026-12-09-0620/onioncreative-studio-hero.jpg",
+      "full": "shots/2026-12-09-0620/onioncreative-studio-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "leeholmes-uk",
+      "url": "https://www.leeholmes.uk/",
+      "hero": "shots/2026-12-09-0620/leeholmes-uk-hero.jpg",
+      "full": "shots/2026-12-09-0620/leeholmes-uk-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
