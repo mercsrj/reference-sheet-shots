@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-10-0620",
+  "items": [
+    {
+      "id": "pda-archi",
+      "url": "https://pda.archi/en",
+      "hero": "shots/2026-12-10-0620/pda-archi-hero.jpg",
+      "full": "shots/2026-12-10-0620/pda-archi-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroRetries": 1,
+      "heroBlank": false
+    },
+    {
+      "id": "citadelgroup-org",
+      "url": "https://citadelgroup.org/",
+      "hero": "shots/2026-12-10-0620/citadelgroup-org-hero.jpg",
+      "full": "shots/2026-12-10-0620/citadelgroup-org-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "twoarchitects-com",
+      "url": "https://www.twoarchitects.com/",
+      "hero": "shots/2026-12-10-0620/twoarchitects-com-hero.jpg",
+      "full": "shots/2026-12-10-0620/twoarchitects-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "zzdp-nl",
+      "url": "https://www.zzdp.nl/",
+      "hero": "shots/2026-12-10-0620/zzdp-nl-hero.jpg",
+      "full": "shots/2026-12-10-0620/zzdp-nl-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "wearebulletproof-com",
+      "url": "https://www.wearebulletproof.com/",
+      "hero": "shots/2026-12-10-0620/wearebulletproof-com-hero.jpg",
+      "full": "shots/2026-12-10-0620/wearebulletproof-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "kissbranding-co-uk",
+      "url": "https://kissbranding.co.uk/",
+      "hero": "shots/2026-12-10-0620/kissbranding-co-uk-hero.jpg",
+      "full": "shots/2026-12-10-0620/kissbranding-co-uk-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "two26-studio",
+      "url": "https://two26.studio/",
+      "hero": "shots/2026-12-10-0620/two26-studio-hero.jpg",
+      "full": "shots/2026-12-10-0620/two26-studio-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "laboiteaslides-fr",
+      "url": "https://laboiteaslides.fr/",
+      "hero": null,
+      "full": null,
+      "ok": false,
+      "error": "page.screenshot: Timeout 30000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n"
+    }
+  ]
+}
