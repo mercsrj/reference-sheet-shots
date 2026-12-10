@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-10-0633",
+  "items": [
+    {
+      "id": "wolfwhale-com",
+      "url": "https://www.wolfwhale.com/",
+      "hero": "shots/2026-12-10-0633/wolfwhale-com-hero.jpg",
+      "full": "shots/2026-12-10-0633/wolfwhale-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "duo-studio-co",
+      "url": "https://duo-studio.co/",
+      "hero": "shots/2026-12-10-0633/duo-studio-co-hero.jpg",
+      "full": "shots/2026-12-10-0633/duo-studio-co-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "playmaker-studio",
+      "url": "https://www.playmaker.studio/",
+      "hero": "shots/2026-12-10-0633/playmaker-studio-hero.jpg",
+      "full": "shots/2026-12-10-0633/playmaker-studio-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "bleuetassocies-com",
+      "url": "https://www.bleuetassocies.com/",
+      "hero": "shots/2026-12-10-0633/bleuetassocies-com-hero.jpg",
+      "full": "shots/2026-12-10-0633/bleuetassocies-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
