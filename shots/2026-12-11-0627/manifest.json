@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-11-0627",
+  "items": [
+    {
+      "id": "thorsenconstruction-us",
+      "url": "https://thorsenconstruction.us/",
+      "hero": "shots/2026-12-11-0627/thorsenconstruction-us-hero.jpg",
+      "full": "shots/2026-12-11-0627/thorsenconstruction-us-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "stonewoodconstruction-com-au",
+      "url": "http://stonewoodconstruction.com.au/",
+      "hero": "shots/2026-12-11-0627/stonewoodconstruction-com-au-hero.jpg",
+      "full": "shots/2026-12-11-0627/stonewoodconstruction-com-au-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "1820productions-com",
+      "url": "https://www.1820productions.com/",
+      "hero": "shots/2026-12-11-0627/1820productions-com-hero.jpg",
+      "full": "shots/2026-12-11-0627/1820productions-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "seriti-tv",
+      "url": "https://www.seriti.tv/",
+      "hero": "shots/2026-12-11-0627/seriti-tv-hero.jpg",
+      "full": "shots/2026-12-11-0627/seriti-tv-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
