@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-11-0620",
+  "items": [
+    {
+      "id": "infes-lt",
+      "url": "https://infes.lt/",
+      "hero": "shots/2026-12-11-0620/infes-lt-hero.jpg",
+      "full": "shots/2026-12-11-0620/infes-lt-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "capezzonearchitecture-com",
+      "url": "https://www.capezzonearchitecture.com/",
+      "hero": "shots/2026-12-11-0620/capezzonearchitecture-com-hero.jpg",
+      "full": "shots/2026-12-11-0620/capezzonearchitecture-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "studioplato-co",
+      "url": "https://www.studioplato.co/",
+      "hero": "shots/2026-12-11-0620/studioplato-co-hero.jpg",
+      "full": "shots/2026-12-11-0620/studioplato-co-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "kodamiami-com",
+      "url": "https://kodamiami.com/",
+      "hero": "shots/2026-12-11-0620/kodamiami-com-hero.jpg",
+      "full": "shots/2026-12-11-0620/kodamiami-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "monument-tv",
+      "url": "https://monument.tv/",
+      "hero": "shots/2026-12-11-0620/monument-tv-hero.jpg",
+      "full": "shots/2026-12-11-0620/monument-tv-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "preymaker-com",
+      "url": "https://preymaker.com/",
+      "hero": "shots/2026-12-11-0620/preymaker-com-hero.jpg",
+      "full": "shots/2026-12-11-0620/preymaker-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "productionportugal-com",
+      "url": "https://productionportugal.com/",
+      "hero": "shots/2026-12-11-0620/productionportugal-com-hero.jpg",
+      "full": "shots/2026-12-11-0620/productionportugal-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "pragenhatlen-com",
+      "url": "https://www.pragenhatlen.com/",
+      "hero": "shots/2026-12-11-0620/pragenhatlen-com-hero.jpg",
+      "full": "shots/2026-12-11-0620/pragenhatlen-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
