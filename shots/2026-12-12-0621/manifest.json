@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-12-0621",
+  "items": [
+    {
+      "id": "huntonbrady-com",
+      "url": "https://www.huntonbrady.com/",
+      "hero": "shots/2026-12-12-0621/huntonbrady-com-hero.jpg",
+      "full": "shots/2026-12-12-0621/huntonbrady-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "flintco-com",
+      "url": "https://flintco.com/",
+      "hero": "shots/2026-12-12-0621/flintco-com-hero.jpg",
+      "full": "shots/2026-12-12-0621/flintco-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroRetries": 3,
+      "heroBlank": true
+    },
+    {
+      "id": "overlandpartners-com",
+      "url": "https://www.overlandpartners.com/",
+      "hero": "shots/2026-12-12-0621/overlandpartners-com-hero.jpg",
+      "full": "shots/2026-12-12-0621/overlandpartners-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "chetwoods-com",
+      "url": "https://www.chetwoods.com/",
+      "hero": "shots/2026-12-12-0621/chetwoods-com-hero.jpg",
+      "full": "shots/2026-12-12-0621/chetwoods-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "opportunity-waltonfamilyfoundation-org",
+      "url": "https://opportunity.waltonfamilyfoundation.org/",
+      "hero": "shots/2026-12-12-0621/opportunity-waltonfamilyfoundation-org-hero.jpg",
+      "full": "shots/2026-12-12-0621/opportunity-waltonfamilyfoundation-org-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "deltacafes-com",
+      "url": "https://www.deltacafes.com/en",
+      "hero": "shots/2026-12-12-0621/deltacafes-com-hero.jpg",
+      "full": "shots/2026-12-12-0621/deltacafes-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "graficheturato-it",
+      "url": "https://graficheturato.it",
+      "hero": "shots/2026-12-12-0621/graficheturato-it-hero.jpg",
+      "full": "shots/2026-12-12-0621/graficheturato-it-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "privalia-ch",
+      "url": "https://privalia.ch",
+      "hero": "shots/2026-12-12-0621/privalia-ch-hero.jpg",
+      "full": "shots/2026-12-12-0621/privalia-ch-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
