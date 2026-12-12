@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-12-0626",
+  "items": [
+    {
+      "id": "usesargent-com",
+      "url": "https://www.usesargent.com/",
+      "hero": "shots/2026-12-12-0626/usesargent-com-hero.jpg",
+      "full": "shots/2026-12-12-0626/usesargent-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "bwconstructioncompany-com",
+      "url": "https://www.bwconstructioncompany.com/",
+      "hero": "shots/2026-12-12-0626/bwconstructioncompany-com-hero.jpg",
+      "full": "shots/2026-12-12-0626/bwconstructioncompany-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
