@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-13-0632",
+  "items": [
+    {
+      "id": "asjp-com-au",
+      "url": "https://asjp.com.au/",
+      "hero": "shots/2026-12-13-0632/asjp-com-au-hero.jpg",
+      "full": "shots/2026-12-13-0632/asjp-com-au-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "ej-architecture-fr",
+      "url": "https://ej-architecture.fr/",
+      "hero": "shots/2026-12-13-0632/ej-architecture-fr-hero.jpg",
+      "full": "shots/2026-12-13-0632/ej-architecture-fr-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "stewartpartners-studio",
+      "url": "https://www.stewartpartners.studio/",
+      "hero": "shots/2026-12-13-0632/stewartpartners-studio-hero.jpg",
+      "full": "shots/2026-12-13-0632/stewartpartners-studio-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "1100architect-com",
+      "url": "https://www.1100architect.com/",
+      "hero": "shots/2026-12-13-0632/1100architect-com-hero.jpg",
+      "full": "shots/2026-12-13-0632/1100architect-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
