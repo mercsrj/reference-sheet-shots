@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-13-0620",
+  "items": [
+    {
+      "id": "damienblumetti-com",
+      "url": "https://www.damienblumetti.com/",
+      "hero": "shots/2026-12-13-0620/damienblumetti-com-hero.jpg",
+      "full": "shots/2026-12-13-0620/damienblumetti-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "greshamsmith-com",
+      "url": "https://www.greshamsmith.com/",
+      "hero": "shots/2026-12-13-0620/greshamsmith-com-hero.jpg",
+      "full": "shots/2026-12-13-0620/greshamsmith-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "equitifyasset-com",
+      "url": "https://equitifyasset.com/",
+      "hero": "shots/2026-12-13-0620/equitifyasset-com-hero.jpg",
+      "full": "shots/2026-12-13-0620/equitifyasset-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "nakagawa-corp-com",
+      "url": "https://nakagawa-corp.com/",
+      "hero": "shots/2026-12-13-0620/nakagawa-corp-com-hero.jpg",
+      "full": "shots/2026-12-13-0620/nakagawa-corp-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroRetries": 1,
+      "heroBlank": false
+    },
+    {
+      "id": "arch-bard-edu",
+      "url": "https://arch.bard.edu/",
+      "hero": "shots/2026-12-13-0620/arch-bard-edu-hero.jpg",
+      "full": "shots/2026-12-13-0620/arch-bard-edu-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "agrumeafarm-it",
+      "url": "https://www.agrumeafarm.it/en",
+      "hero": "shots/2026-12-13-0620/agrumeafarm-it-hero.jpg",
+      "full": "shots/2026-12-13-0620/agrumeafarm-it-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "extrafazant-nl",
+      "url": "https://www.extrafazant.nl/",
+      "hero": "shots/2026-12-13-0620/extrafazant-nl-hero.jpg",
+      "full": "shots/2026-12-13-0620/extrafazant-nl-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "herasymenkox-com",
+      "url": "https://herasymenkox.com/",
+      "hero": "shots/2026-12-13-0620/herasymenkox-com-hero.jpg",
+      "full": "shots/2026-12-13-0620/herasymenkox-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroRetries": 3,
+      "heroBlank": true
+    }
+  ]
+}
