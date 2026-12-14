@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-14-0620",
+  "items": [
+    {
+      "id": "studiokhora-com",
+      "url": "https://www.studiokhora.com/",
+      "hero": "shots/2026-12-14-0620/studiokhora-com-hero.jpg",
+      "full": "shots/2026-12-14-0620/studiokhora-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "dcspaces-co-uk",
+      "url": "https://dcspaces.co.uk/",
+      "hero": "shots/2026-12-14-0620/dcspaces-co-uk-hero.jpg",
+      "full": "shots/2026-12-14-0620/dcspaces-co-uk-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "wood-base-nl",
+      "url": "https://wood-base.nl/",
+      "hero": "shots/2026-12-14-0620/wood-base-nl-hero.jpg",
+      "full": "shots/2026-12-14-0620/wood-base-nl-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "discoverybuildersllc-com",
+      "url": "https://discoverybuildersllc.com/",
+      "hero": "shots/2026-12-14-0620/discoverybuildersllc-com-hero.jpg",
+      "full": "shots/2026-12-14-0620/discoverybuildersllc-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "terakawaoffice-com",
+      "url": "https://www.terakawaoffice.com/en/",
+      "hero": "shots/2026-12-14-0620/terakawaoffice-com-hero.jpg",
+      "full": "shots/2026-12-14-0620/terakawaoffice-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "fineacts-co",
+      "url": "https://fineacts.co/",
+      "hero": null,
+      "full": null,
+      "ok": false,
+      "error": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://fineacts.co/\nCall log:\n  - navigating to \"https://fineacts.co/\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "id": "sondaven-com",
+      "url": "https://sondaven.com/en",
+      "hero": "shots/2026-12-14-0620/sondaven-com-hero.jpg",
+      "full": "shots/2026-12-14-0620/sondaven-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "verticalurbanism-org",
+      "url": "https://verticalurbanism.org/",
+      "hero": "shots/2026-12-14-0620/verticalurbanism-org-hero.jpg",
+      "full": "shots/2026-12-14-0620/verticalurbanism-org-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
