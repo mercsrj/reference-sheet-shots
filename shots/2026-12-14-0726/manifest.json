@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-14-0726",
+  "items": [
+    {
+      "id": "etablissements-studio",
+      "url": "https://etablissements.studio/",
+      "hero": "shots/2026-12-14-0726/etablissements-studio-hero.jpg",
+      "full": "shots/2026-12-14-0726/etablissements-studio-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "arrova-eu",
+      "url": "https://arrova.eu/",
+      "hero": "shots/2026-12-14-0726/arrova-eu-hero.jpg",
+      "full": "shots/2026-12-14-0726/arrova-eu-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "ol-studio",
+      "url": "https://ol.studio/",
+      "hero": "shots/2026-12-14-0726/ol-studio-hero.jpg",
+      "full": "shots/2026-12-14-0726/ol-studio-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
