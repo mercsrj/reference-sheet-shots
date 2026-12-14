@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-14-0631",
+  "items": [
+    {
+      "id": "berch-ch",
+      "url": "https://www.berch.ch/",
+      "hero": "shots/2026-12-14-0631/berch-ch-hero.jpg",
+      "full": "shots/2026-12-14-0631/berch-ch-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "patmos-studio",
+      "url": "https://patmos.studio/",
+      "hero": "shots/2026-12-14-0631/patmos-studio-hero.jpg",
+      "full": "shots/2026-12-14-0631/patmos-studio-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "stillform-homes",
+      "url": "https://stillform.homes/",
+      "hero": "shots/2026-12-14-0631/stillform-homes-hero.jpg",
+      "full": "shots/2026-12-14-0631/stillform-homes-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
