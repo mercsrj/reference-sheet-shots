@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-15-0621",
+  "items": [
+    {
+      "id": "finfrock-com",
+      "url": "https://www.finfrock.com/",
+      "hero": "shots/2026-12-15-0621/finfrock-com-hero.jpg",
+      "full": "shots/2026-12-15-0621/finfrock-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "agrobexdeweloper-pl",
+      "url": "https://agrobexdeweloper.pl/",
+      "hero": "shots/2026-12-15-0621/agrobexdeweloper-pl-hero.jpg",
+      "full": "shots/2026-12-15-0621/agrobexdeweloper-pl-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroRetries": 3,
+      "heroBlank": true
+    },
+    {
+      "id": "wjarc-com",
+      "url": "https://www.wjarc.com/",
+      "hero": "shots/2026-12-15-0621/wjarc-com-hero.jpg",
+      "full": "shots/2026-12-15-0621/wjarc-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "archidomo-fr",
+      "url": "https://www.archidomo.fr/",
+      "hero": "shots/2026-12-15-0621/archidomo-fr-hero.jpg",
+      "full": "shots/2026-12-15-0621/archidomo-fr-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "unhide-be",
+      "url": "https://unhide.be/",
+      "hero": "shots/2026-12-15-0621/unhide-be-hero.jpg",
+      "full": "shots/2026-12-15-0621/unhide-be-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "emblematica-agency",
+      "url": "https://emblematica.agency/",
+      "hero": "shots/2026-12-15-0621/emblematica-agency-hero.jpg",
+      "full": "shots/2026-12-15-0621/emblematica-agency-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "casa-tori-com",
+      "url": "https://casa-tori.com/",
+      "hero": "shots/2026-12-15-0621/casa-tori-com-hero.jpg",
+      "full": "shots/2026-12-15-0621/casa-tori-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "ceragres-ca",
+      "url": "https://www.ceragres.ca/",
+      "hero": "shots/2026-12-15-0621/ceragres-ca-hero.jpg",
+      "full": "shots/2026-12-15-0621/ceragres-ca-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
