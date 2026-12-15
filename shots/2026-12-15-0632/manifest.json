@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-15-0632",
+  "items": [
+    {
+      "id": "havenconstructions-com-au",
+      "url": "https://www.havenconstructions.com.au/",
+      "hero": "shots/2026-12-15-0632/havenconstructions-com-au-hero.jpg",
+      "full": "shots/2026-12-15-0632/havenconstructions-com-au-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "verityandcohomes-com",
+      "url": "https://www.verityandcohomes.com/",
+      "hero": "shots/2026-12-15-0632/verityandcohomes-com-hero.jpg",
+      "full": "shots/2026-12-15-0632/verityandcohomes-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
