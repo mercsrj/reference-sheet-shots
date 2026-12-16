@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-16-0620",
+  "items": [
+    {
+      "id": "deangelisdiamond-com",
+      "url": "https://www.deangelisdiamond.com/",
+      "hero": "shots/2026-12-16-0620/deangelisdiamond-com-hero.jpg",
+      "full": "shots/2026-12-16-0620/deangelisdiamond-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "mortenson-com",
+      "url": "https://www.mortenson.com/",
+      "hero": "shots/2026-12-16-0620/mortenson-com-hero.jpg",
+      "full": "shots/2026-12-16-0620/mortenson-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "hoytarchitects-com",
+      "url": "https://www.hoytarchitects.com/",
+      "hero": "shots/2026-12-16-0620/hoytarchitects-com-hero.jpg",
+      "full": "shots/2026-12-16-0620/hoytarchitects-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "bbf-com",
+      "url": "https://bbf.com/",
+      "hero": "shots/2026-12-16-0620/bbf-com-hero.jpg",
+      "full": "shots/2026-12-16-0620/bbf-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "contentarchitecture-dev",
+      "url": "https://www.contentarchitecture.dev/",
+      "hero": "shots/2026-12-16-0620/contentarchitecture-dev-hero.jpg",
+      "full": "shots/2026-12-16-0620/contentarchitecture-dev-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "plgroup-com",
+      "url": "https://plgroup.com",
+      "hero": "shots/2026-12-16-0620/plgroup-com-hero.jpg",
+      "full": "shots/2026-12-16-0620/plgroup-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "dada-montreal-ca",
+      "url": "https://www.dada-montreal.ca/",
+      "hero": "shots/2026-12-16-0620/dada-montreal-ca-hero.jpg",
+      "full": "shots/2026-12-16-0620/dada-montreal-ca-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "huxleysaga-com",
+      "url": "https://www.huxleysaga.com/",
+      "hero": "shots/2026-12-16-0620/huxleysaga-com-hero.jpg",
+      "full": "shots/2026-12-16-0620/huxleysaga-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
