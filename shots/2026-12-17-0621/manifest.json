@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-17-0621",
+  "items": [
+    {
+      "id": "verdex-com",
+      "url": "https://verdex.com/",
+      "hero": "shots/2026-12-17-0621/verdex-com-hero.jpg",
+      "full": "shots/2026-12-17-0621/verdex-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "dixhite-com",
+      "url": "https://www.dixhite.com/",
+      "hero": "shots/2026-12-17-0621/dixhite-com-hero.jpg",
+      "full": "shots/2026-12-17-0621/dixhite-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "swinerton-com",
+      "url": "https://www.swinerton.com/",
+      "hero": "shots/2026-12-17-0621/swinerton-com-hero.jpg",
+      "full": "shots/2026-12-17-0621/swinerton-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroRetries": 3,
+      "heroBlank": true
+    },
+    {
+      "id": "baarro-com",
+      "url": "https://baarro.com",
+      "hero": "shots/2026-12-17-0621/baarro-com-hero.jpg",
+      "full": "shots/2026-12-17-0621/baarro-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "tile-pt",
+      "url": "https://tile.pt",
+      "hero": "shots/2026-12-17-0621/tile-pt-hero.jpg",
+      "full": "shots/2026-12-17-0621/tile-pt-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "lemma-studio",
+      "url": "https://lemma.studio",
+      "hero": "shots/2026-12-17-0621/lemma-studio-hero.jpg",
+      "full": "shots/2026-12-17-0621/lemma-studio-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "vordingborgprivatskole-dk",
+      "url": "https://vordingborgprivatskole.dk",
+      "hero": "shots/2026-12-17-0621/vordingborgprivatskole-dk-hero.jpg",
+      "full": "shots/2026-12-17-0621/vordingborgprivatskole-dk-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "moxietheatre-com",
+      "url": "https://moxietheatre.com/",
+      "hero": "shots/2026-12-17-0621/moxietheatre-com-hero.jpg",
+      "full": "shots/2026-12-17-0621/moxietheatre-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
