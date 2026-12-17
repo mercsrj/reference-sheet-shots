@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-17-0621",
+ "items": [
+  {
+   "id": "verdex-com",
+   "url": "https://verdex.com/"
+  },
+  {
+   "id": "dixhite-com",
+   "url": "https://www.dixhite.com/"
+  },
+  {
+   "id": "swinerton-com",
+   "url": "https://www.swinerton.com/"
+  },
+  {
+   "id": "baarro-com",
+   "url": "https://baarro.com"
+  },
+  {
+   "id": "tile-pt",
+   "url": "https://tile.pt"
+  },
+  {
+   "id": "lemma-studio",
+   "url": "https://lemma.studio"
+  },
+  {
+   "id": "vordingborgprivatskole-dk",
+   "url": "https://vordingborgprivatskole.dk"
+  },
+  {
+   "id": "moxietheatre-com",
+   "url": "https://moxietheatre.com/"
+  }
+ ]
+}
