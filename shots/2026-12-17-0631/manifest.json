@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-17-0631",
+  "items": [
+    {
+      "id": "jedunn-com",
+      "url": "https://jedunn.com/",
+      "hero": "shots/2026-12-17-0631/jedunn-com-hero.jpg",
+      "full": "shots/2026-12-17-0631/jedunn-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "unhide-be",
+      "url": "https://unhide.be",
+      "hero": "shots/2026-12-17-0631/unhide-be-hero.jpg",
+      "full": "shots/2026-12-17-0631/unhide-be-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "bleuetassocies-com",
+      "url": "https://www.bleuetassocies.com/",
+      "hero": "shots/2026-12-17-0631/bleuetassocies-com-hero.jpg",
+      "full": "shots/2026-12-17-0631/bleuetassocies-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "dada-montreal-ca",
+      "url": "https://www.dada-montreal.ca/",
+      "hero": "shots/2026-12-17-0631/dada-montreal-ca-hero.jpg",
+      "full": "shots/2026-12-17-0631/dada-montreal-ca-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
