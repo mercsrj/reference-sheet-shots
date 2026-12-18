@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-18-0731",
+  "items": [
+    {
+      "id": "stratusteam-com",
+      "url": "https://stratusteam.com/",
+      "hero": "shots/2026-12-18-0731/stratusteam-com-hero.jpg",
+      "full": "shots/2026-12-18-0731/stratusteam-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "landgoedvanmaurik-nl",
+      "url": "https://landgoedvanmaurik.nl",
+      "hero": null,
+      "full": null,
+      "ok": false,
+      "error": "page.screenshot: Timeout 30000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n"
+    },
+    {
+      "id": "journalist-house-com",
+      "url": "https://www.journalist-house.com",
+      "hero": "shots/2026-12-18-0731/journalist-house-com-hero.jpg",
+      "full": "shots/2026-12-18-0731/journalist-house-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "palehall-co-uk",
+      "url": "https://palehall.co.uk/",
+      "hero": "shots/2026-12-18-0731/palehall-co-uk-hero.jpg",
+      "full": "shots/2026-12-18-0731/palehall-co-uk-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "almaceciliasuarez-com",
+      "url": "https://almaceciliasuarez.com/",
+      "hero": "shots/2026-12-18-0731/almaceciliasuarez-com-hero.jpg",
+      "full": "shots/2026-12-18-0731/almaceciliasuarez-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "eunjeongyoo-com",
+      "url": "https://eunjeongyoo.com/",
+      "hero": "shots/2026-12-18-0731/eunjeongyoo-com-hero.jpg",
+      "full": "shots/2026-12-18-0731/eunjeongyoo-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "dazed100-dazed-me",
+      "url": "https://dazed100.dazed.me/",
+      "hero": "shots/2026-12-18-0731/dazed100-dazed-me-hero.jpg",
+      "full": "shots/2026-12-18-0731/dazed100-dazed-me-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
