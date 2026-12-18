@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-18-0738",
+  "items": [
+    {
+      "id": "voltaskai-endover-ee",
+      "url": "https://voltaskai.endover.ee/en",
+      "hero": "shots/2026-12-18-0738/voltaskai-endover-ee-hero.jpg",
+      "full": "shots/2026-12-18-0738/voltaskai-endover-ee-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "ownprimland-com",
+      "url": "https://ownprimland.com/",
+      "hero": "shots/2026-12-18-0738/ownprimland-com-hero.jpg",
+      "full": "shots/2026-12-18-0738/ownprimland-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "westlyn-berlin",
+      "url": "https://westlyn.berlin",
+      "hero": "shots/2026-12-18-0738/westlyn-berlin-hero.jpg",
+      "full": "shots/2026-12-18-0738/westlyn-berlin-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
