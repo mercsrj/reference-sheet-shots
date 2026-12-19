@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-19-0636",
+  "items": [
+    {
+      "id": "kronfolhomes-com",
+      "url": "https://www.kronfolhomes.com/",
+      "hero": "shots/2026-12-19-0636/kronfolhomes-com-hero.jpg",
+      "full": "shots/2026-12-19-0636/kronfolhomes-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "toscom-pl",
+      "url": "https://www.toscom.pl/",
+      "hero": "shots/2026-12-19-0636/toscom-pl-hero.jpg",
+      "full": "shots/2026-12-19-0636/toscom-pl-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "thelinestudio-com",
+      "url": "https://thelinestudio.com/",
+      "hero": "shots/2026-12-19-0636/thelinestudio-com-hero.jpg",
+      "full": "shots/2026-12-19-0636/thelinestudio-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "mindmarket-com",
+      "url": "https://mindmarket.com/",
+      "hero": "shots/2026-12-19-0636/mindmarket-com-hero.jpg",
+      "full": "shots/2026-12-19-0636/mindmarket-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
