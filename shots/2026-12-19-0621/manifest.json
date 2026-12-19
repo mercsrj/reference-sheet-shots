@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-19-0621",
+  "items": [
+    {
+      "id": "varazdin-novogradnja-com",
+      "url": "https://varazdin-novogradnja.com/",
+      "hero": null,
+      "full": null,
+      "ok": false,
+      "error": "page.screenshot: Timeout 30000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n"
+    },
+    {
+      "id": "murrayhomesinc-com",
+      "url": "https://murrayhomesinc.com/",
+      "hero": null,
+      "full": null,
+      "ok": false,
+      "error": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://murrayhomesinc.com/\nCall log:\n  - navigating to \"https://murrayhomesinc.com/\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "id": "huts-com",
+      "url": "https://huts.com/",
+      "hero": "shots/2026-12-19-0621/huts-com-hero.jpg",
+      "full": "shots/2026-12-19-0621/huts-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "mesharchitects-co-uk",
+      "url": "https://www.mesharchitects.co.uk/",
+      "hero": "shots/2026-12-19-0621/mesharchitects-co-uk-hero.jpg",
+      "full": "shots/2026-12-19-0621/mesharchitects-co-uk-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "daikifujita-com",
+      "url": "https://daikifujita.com",
+      "hero": "shots/2026-12-19-0621/daikifujita-com-hero.jpg",
+      "full": "shots/2026-12-19-0621/daikifujita-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroRetries": 3,
+      "heroBlank": true
+    },
+    {
+      "id": "katiasmet-com",
+      "url": "https://katiasmet.com",
+      "hero": "shots/2026-12-19-0621/katiasmet-com-hero.jpg",
+      "full": "shots/2026-12-19-0621/katiasmet-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "mercaticulturalipordenone-it",
+      "url": "https://mercaticulturalipordenone.it/",
+      "hero": null,
+      "full": null,
+      "ok": false,
+      "error": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://mercaticulturalipordenone.it/\nCall log:\n  - navigating to \"https://mercaticulturalipordenone.it/\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "id": "dylanblaty-com",
+      "url": "https://dylanblaty.com/",
+      "hero": "shots/2026-12-19-0621/dylanblaty-com-hero.jpg",
+      "full": "shots/2026-12-19-0621/dylanblaty-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
