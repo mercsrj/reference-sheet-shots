@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-20-0621",
+  "items": [
+    {
+      "id": "constructiondesourdy-com",
+      "url": "https://www.constructiondesourdy.com/en/",
+      "hero": "shots/2026-12-20-0621/constructiondesourdy-com-hero.jpg",
+      "full": "shots/2026-12-20-0621/constructiondesourdy-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "the1-amsterdam",
+      "url": "https://the1.amsterdam/",
+      "hero": "shots/2026-12-20-0621/the1-amsterdam-hero.jpg",
+      "full": "shots/2026-12-20-0621/the1-amsterdam-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "edisonfangworkshop-com",
+      "url": "https://edisonfangworkshop.com",
+      "hero": "shots/2026-12-20-0621/edisonfangworkshop-com-hero.jpg",
+      "full": "shots/2026-12-20-0621/edisonfangworkshop-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "samplehouse-nyc",
+      "url": "https://samplehouse.nyc/",
+      "hero": "shots/2026-12-20-0621/samplehouse-nyc-hero.jpg",
+      "full": "shots/2026-12-20-0621/samplehouse-nyc-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "thebiglime-com",
+      "url": "https://thebiglime.com/",
+      "hero": "shots/2026-12-20-0621/thebiglime-com-hero.jpg",
+      "full": "shots/2026-12-20-0621/thebiglime-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "2026-offball-news",
+      "url": "https://2026.offball.news/",
+      "hero": "shots/2026-12-20-0621/2026-offball-news-hero.jpg",
+      "full": "shots/2026-12-20-0621/2026-offball-news-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "quynh-moe",
+      "url": "https://quynh.moe/",
+      "hero": "shots/2026-12-20-0621/quynh-moe-hero.jpg",
+      "full": "shots/2026-12-20-0621/quynh-moe-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "byobmag-com",
+      "url": "https://byobmag.com/",
+      "hero": "shots/2026-12-20-0621/byobmag-com-hero.jpg",
+      "full": "shots/2026-12-20-0621/byobmag-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
