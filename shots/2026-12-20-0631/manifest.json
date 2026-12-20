@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-20-0631",
+  "items": [
+    {
+      "id": "giancarlovalle-com",
+      "url": "https://giancarlovalle.com/",
+      "hero": "shots/2026-12-20-0631/giancarlovalle-com-hero.jpg",
+      "full": "shots/2026-12-20-0631/giancarlovalle-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
