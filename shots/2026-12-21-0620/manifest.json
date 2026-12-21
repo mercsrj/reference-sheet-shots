@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-21-0620",
+  "items": [
+    {
+      "id": "cphcorp-com",
+      "url": "https://www.cphcorp.com/",
+      "hero": "shots/2026-12-21-0620/cphcorp-com-hero.jpg",
+      "full": "shots/2026-12-21-0620/cphcorp-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "bsharchitects-com",
+      "url": "https://bsharchitects.com/",
+      "hero": "shots/2026-12-21-0620/bsharchitects-com-hero.jpg",
+      "full": "shots/2026-12-21-0620/bsharchitects-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroRetries": 3,
+      "heroBlank": true
+    },
+    {
+      "id": "360lexingtonave-com",
+      "url": "https://360lexingtonave.com",
+      "hero": "shots/2026-12-21-0620/360lexingtonave-com-hero.jpg",
+      "full": "shots/2026-12-21-0620/360lexingtonave-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "thenest-pl",
+      "url": "https://thenest.pl/en",
+      "hero": "shots/2026-12-21-0620/thenest-pl-hero.jpg",
+      "full": "shots/2026-12-21-0620/thenest-pl-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "baseline-agency",
+      "url": "https://www.baseline.agency/",
+      "hero": "shots/2026-12-21-0620/baseline-agency-hero.jpg",
+      "full": "shots/2026-12-21-0620/baseline-agency-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "dufourcollaborative-com",
+      "url": "https://www.dufourcollaborative.com/",
+      "hero": "shots/2026-12-21-0620/dufourcollaborative-com-hero.jpg",
+      "full": "shots/2026-12-21-0620/dufourcollaborative-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "fourstripes-com-au",
+      "url": "https://fourstripes.com.au/",
+      "hero": "shots/2026-12-21-0620/fourstripes-com-au-hero.jpg",
+      "full": "shots/2026-12-21-0620/fourstripes-com-au-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "oblikworks-com",
+      "url": "https://oblikworks.com/",
+      "hero": "shots/2026-12-21-0620/oblikworks-com-hero.jpg",
+      "full": "shots/2026-12-21-0620/oblikworks-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
