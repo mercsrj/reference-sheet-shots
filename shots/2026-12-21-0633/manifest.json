@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-21-0633",
+  "items": [
+    {
+      "id": "mostudio-co",
+      "url": "https://www.mostudio.co/",
+      "hero": "shots/2026-12-21-0633/mostudio-co-hero.jpg",
+      "full": "shots/2026-12-21-0633/mostudio-co-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
