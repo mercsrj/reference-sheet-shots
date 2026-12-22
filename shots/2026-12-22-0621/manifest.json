@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-22-0621",
+  "items": [
+    {
+      "id": "kmfarchitects-com",
+      "url": "https://www.kmfarchitects.com/",
+      "hero": "shots/2026-12-22-0621/kmfarchitects-com-hero.jpg",
+      "full": "shots/2026-12-22-0621/kmfarchitects-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "whartonsmith-com",
+      "url": "https://www.whartonsmith.com/",
+      "hero": "shots/2026-12-22-0621/whartonsmith-com-hero.jpg",
+      "full": "shots/2026-12-22-0621/whartonsmith-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "theresidentialeye-com",
+      "url": "https://www.theresidentialeye.com",
+      "hero": "shots/2026-12-22-0621/theresidentialeye-com-hero.jpg",
+      "full": "shots/2026-12-22-0621/theresidentialeye-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "kimgordondesigns-com",
+      "url": "https://www.kimgordondesigns.com/",
+      "hero": "shots/2026-12-22-0621/kimgordondesigns-com-hero.jpg",
+      "full": "shots/2026-12-22-0621/kimgordondesigns-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "thedot-space",
+      "url": "https://www.thedot.space",
+      "hero": "shots/2026-12-22-0621/thedot-space-hero.jpg",
+      "full": "shots/2026-12-22-0621/thedot-space-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "rngs-co",
+      "url": "https://rngs.co/",
+      "hero": "shots/2026-12-22-0621/rngs-co-hero.jpg",
+      "full": "shots/2026-12-22-0621/rngs-co-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "superlogical-com",
+      "url": "https://www.superlogical.com/",
+      "hero": "shots/2026-12-22-0621/superlogical-com-hero.jpg",
+      "full": "shots/2026-12-22-0621/superlogical-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "karnery-com",
+      "url": "https://karnery.com/",
+      "hero": "shots/2026-12-22-0621/karnery-com-hero.jpg",
+      "full": "shots/2026-12-22-0621/karnery-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
