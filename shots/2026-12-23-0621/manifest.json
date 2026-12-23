@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-23-0621",
+  "items": [
+    {
+      "id": "gluckplus-com",
+      "url": "https://gluckplus.com/",
+      "hero": "shots/2026-12-23-0621/gluckplus-com-hero.jpg",
+      "full": "shots/2026-12-23-0621/gluckplus-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "arhomes-com",
+      "url": "https://www.arhomes.com/",
+      "hero": "shots/2026-12-23-0621/arhomes-com-hero.jpg",
+      "full": "shots/2026-12-23-0621/arhomes-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "ennead-com",
+      "url": "https://ennead.com/",
+      "hero": "shots/2026-12-23-0621/ennead-com-hero.jpg",
+      "full": "shots/2026-12-23-0621/ennead-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "mk27-com",
+      "url": "https://mk27.com/",
+      "hero": "shots/2026-12-23-0621/mk27-com-hero.jpg",
+      "full": "shots/2026-12-23-0621/mk27-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "developments-media",
+      "url": "https://developments.media",
+      "hero": "shots/2026-12-23-0621/developments-media-hero.jpg",
+      "full": "shots/2026-12-23-0621/developments-media-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "studiesincounting-com",
+      "url": "https://studiesincounting.com",
+      "hero": "shots/2026-12-23-0621/studiesincounting-com-hero.jpg",
+      "full": "shots/2026-12-23-0621/studiesincounting-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "tagegallery-com",
+      "url": "https://tagegallery.com",
+      "hero": "shots/2026-12-23-0621/tagegallery-com-hero.jpg",
+      "full": "shots/2026-12-23-0621/tagegallery-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "nickfouquet-com",
+      "url": "https://nickfouquet.com",
+      "hero": "shots/2026-12-23-0621/nickfouquet-com-hero.jpg",
+      "full": "shots/2026-12-23-0621/nickfouquet-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
