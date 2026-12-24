@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-24-0620",
+  "items": [
+    {
+      "id": "ltdbuilders-com",
+      "url": "https://www.ltdbuilders.com/",
+      "hero": "shots/2026-12-24-0620/ltdbuilders-com-hero.jpg",
+      "full": "shots/2026-12-24-0620/ltdbuilders-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "nardesignstudio-com",
+      "url": "https://nardesignstudio.com/",
+      "hero": "shots/2026-12-24-0620/nardesignstudio-com-hero.jpg",
+      "full": "shots/2026-12-24-0620/nardesignstudio-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "modusprojects-nl",
+      "url": "https://www.modusprojects.nl/",
+      "hero": "shots/2026-12-24-0620/modusprojects-nl-hero.jpg",
+      "full": "shots/2026-12-24-0620/modusprojects-nl-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "bybang-co",
+      "url": "https://bybang.co/",
+      "hero": "shots/2026-12-24-0620/bybang-co-hero.jpg",
+      "full": "shots/2026-12-24-0620/bybang-co-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "wandr-studio",
+      "url": "https://www.wandr.studio",
+      "hero": "shots/2026-12-24-0620/wandr-studio-hero.jpg",
+      "full": "shots/2026-12-24-0620/wandr-studio-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "aspacebeyond-com",
+      "url": "https://aspacebeyond.com",
+      "hero": "shots/2026-12-24-0620/aspacebeyond-com-hero.jpg",
+      "full": "shots/2026-12-24-0620/aspacebeyond-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "kreisson-com-au",
+      "url": "https://kreisson.com.au/",
+      "hero": "shots/2026-12-24-0620/kreisson-com-au-hero.jpg",
+      "full": "shots/2026-12-24-0620/kreisson-com-au-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "loopsii-com",
+      "url": "https://loopsii.com/",
+      "hero": "shots/2026-12-24-0620/loopsii-com-hero.jpg",
+      "full": "shots/2026-12-24-0620/loopsii-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
