@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-25-0633",
+  "items": [
+    {
+      "id": "reddottours-com",
+      "url": "https://www.reddottours.com/",
+      "hero": "shots/2026-12-25-0633/reddottours-com-hero.jpg",
+      "full": "shots/2026-12-25-0633/reddottours-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "fitosauna-com",
+      "url": "https://fitosauna.com/",
+      "hero": "shots/2026-12-25-0633/fitosauna-com-hero.jpg",
+      "full": "shots/2026-12-25-0633/fitosauna-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
