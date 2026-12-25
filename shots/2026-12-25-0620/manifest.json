@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-25-0620",
+  "items": [
+    {
+      "id": "lavidagroup-com-au",
+      "url": "https://lavidagroup.com.au/",
+      "hero": "shots/2026-12-25-0620/lavidagroup-com-au-hero.jpg",
+      "full": "shots/2026-12-25-0620/lavidagroup-com-au-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "driessenarchitectuur-nl",
+      "url": "https://driessenarchitectuur.nl",
+      "hero": "shots/2026-12-25-0620/driessenarchitectuur-nl-hero.jpg",
+      "full": "shots/2026-12-25-0620/driessenarchitectuur-nl-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "arquitectonicageo-com",
+      "url": "https://arquitectonicageo.com/",
+      "hero": "shots/2026-12-25-0620/arquitectonicageo-com-hero.jpg",
+      "full": "shots/2026-12-25-0620/arquitectonicageo-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "dsgninterior-se",
+      "url": "https://dsgninterior.se",
+      "hero": "shots/2026-12-25-0620/dsgninterior-se-hero.jpg",
+      "full": "shots/2026-12-25-0620/dsgninterior-se-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "terrenohotel-com",
+      "url": "https://www.terrenohotel.com/en/",
+      "hero": "shots/2026-12-25-0620/terrenohotel-com-hero.jpg",
+      "full": "shots/2026-12-25-0620/terrenohotel-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroRetries": 3,
+      "heroBlank": true
+    },
+    {
+      "id": "unitedcarriers-com",
+      "url": "https://unitedcarriers.com/",
+      "hero": "shots/2026-12-25-0620/unitedcarriers-com-hero.jpg",
+      "full": "shots/2026-12-25-0620/unitedcarriers-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "henc-law",
+      "url": "https://www.henc.law",
+      "hero": "shots/2026-12-25-0620/henc-law-hero.jpg",
+      "full": "shots/2026-12-25-0620/henc-law-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "bar-topas-ch",
+      "url": "https://bar-topas.ch/",
+      "hero": "shots/2026-12-25-0620/bar-topas-ch-hero.jpg",
+      "full": "shots/2026-12-25-0620/bar-topas-ch-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
