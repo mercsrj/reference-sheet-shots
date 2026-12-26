@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-26-0621",
+  "items": [
+    {
+      "id": "eridelconstruction-com",
+      "url": "https://eridelconstruction.com/",
+      "hero": "shots/2026-12-26-0621/eridelconstruction-com-hero.jpg",
+      "full": "shots/2026-12-26-0621/eridelconstruction-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "plusurbia-com",
+      "url": "https://www.plusurbia.com/",
+      "hero": "shots/2026-12-26-0621/plusurbia-com-hero.jpg",
+      "full": "shots/2026-12-26-0621/plusurbia-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "as-associates-jp",
+      "url": "https://as-associates.jp",
+      "hero": "shots/2026-12-26-0621/as-associates-jp-hero.jpg",
+      "full": "shots/2026-12-26-0621/as-associates-jp-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "clearwater-london",
+      "url": "https://www.clearwater.london/",
+      "hero": "shots/2026-12-26-0621/clearwater-london-hero.jpg",
+      "full": "shots/2026-12-26-0621/clearwater-london-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "audiolab-gr",
+      "url": "https://audiolab.gr/en/",
+      "hero": "shots/2026-12-26-0621/audiolab-gr-hero.jpg",
+      "full": "shots/2026-12-26-0621/audiolab-gr-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "ouiwill-com",
+      "url": "https://www.ouiwill.com/",
+      "hero": "shots/2026-12-26-0621/ouiwill-com-hero.jpg",
+      "full": "shots/2026-12-26-0621/ouiwill-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "formingfunction-se",
+      "url": "https://www.formingfunction.se",
+      "hero": "shots/2026-12-26-0621/formingfunction-se-hero.jpg",
+      "full": "shots/2026-12-26-0621/formingfunction-se-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "x-l-work",
+      "url": "https://www.x-l.work",
+      "hero": "shots/2026-12-26-0621/x-l-work-hero.jpg",
+      "full": "shots/2026-12-26-0621/x-l-work-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
