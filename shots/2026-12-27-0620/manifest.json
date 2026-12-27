@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-27-0620",
+  "items": [
+    {
+      "id": "aftercollaborative-com",
+      "url": "https://www.aftercollaborative.com",
+      "hero": "shots/2026-12-27-0620/aftercollaborative-com-hero.jpg",
+      "full": "shots/2026-12-27-0620/aftercollaborative-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "kembleinteriors-com",
+      "url": "https://www.kembleinteriors.com/",
+      "hero": "shots/2026-12-27-0620/kembleinteriors-com-hero.jpg",
+      "full": "shots/2026-12-27-0620/kembleinteriors-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "cleanlines-com-au",
+      "url": "https://cleanlines.com.au/",
+      "hero": "shots/2026-12-27-0620/cleanlines-com-au-hero.jpg",
+      "full": "shots/2026-12-27-0620/cleanlines-com-au-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "zackdevito-com",
+      "url": "https://www.zackdevito.com/",
+      "hero": "shots/2026-12-27-0620/zackdevito-com-hero.jpg",
+      "full": "shots/2026-12-27-0620/zackdevito-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "motiveone-com",
+      "url": "https://motiveone.com",
+      "hero": "shots/2026-12-27-0620/motiveone-com-hero.jpg",
+      "full": "shots/2026-12-27-0620/motiveone-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "lar42hotels-com",
+      "url": "https://www.lar42hotels.com/",
+      "hero": "shots/2026-12-27-0620/lar42hotels-com-hero.jpg",
+      "full": "shots/2026-12-27-0620/lar42hotels-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "kei-inc-jp",
+      "url": "https://kei-inc.jp",
+      "hero": "shots/2026-12-27-0620/kei-inc-jp-hero.jpg",
+      "full": "shots/2026-12-27-0620/kei-inc-jp-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "fitosauna-com",
+      "url": "https://fitosauna.com/",
+      "hero": "shots/2026-12-27-0620/fitosauna-com-hero.jpg",
+      "full": "shots/2026-12-27-0620/fitosauna-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
