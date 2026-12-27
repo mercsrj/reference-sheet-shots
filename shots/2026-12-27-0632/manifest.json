@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-27-0632",
+  "items": [
+    {
+      "id": "belliwelli-com",
+      "url": "https://belliwelli.com/",
+      "hero": "shots/2026-12-27-0632/belliwelli-com-hero.jpg",
+      "full": "shots/2026-12-27-0632/belliwelli-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
