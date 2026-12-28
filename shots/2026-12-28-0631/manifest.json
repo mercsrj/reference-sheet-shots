@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-28-0631",
+  "items": [
+    {
+      "id": "inlandhomes-com",
+      "url": "https://inlandhomes.com/",
+      "hero": "shots/2026-12-28-0631/inlandhomes-com-hero.jpg",
+      "full": "shots/2026-12-28-0631/inlandhomes-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "protohomes-com",
+      "url": "https://www.protohomes.com/",
+      "hero": null,
+      "full": null,
+      "ok": false,
+      "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.protohomes.com/\nCall log:\n  - navigating to \"https://www.protohomes.com/\", waiting until \"domcontentloaded\"\n"
+    }
+  ]
+}
