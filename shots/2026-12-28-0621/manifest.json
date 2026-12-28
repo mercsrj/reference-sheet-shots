@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-28-0621",
+  "items": [
+    {
+      "id": "kurtzhomes-com",
+      "url": "https://www.kurtzhomes.com/",
+      "hero": null,
+      "full": null,
+      "ok": false,
+      "error": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.kurtzhomes.com/\nCall log:\n  - navigating to \"https://www.kurtzhomes.com/\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "id": "nandezdesign-com",
+      "url": "https://nandezdesign.com/",
+      "hero": "shots/2026-12-28-0621/nandezdesign-com-hero.jpg",
+      "full": "shots/2026-12-28-0621/nandezdesign-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "dda-architectes-com",
+      "url": "https://dda-architectes.com",
+      "hero": "shots/2026-12-28-0621/dda-architectes-com-hero.jpg",
+      "full": "shots/2026-12-28-0621/dda-architectes-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "aliciaracovolis-com",
+      "url": "https://www.aliciaracovolis.com",
+      "hero": "shots/2026-12-28-0621/aliciaracovolis-com-hero.jpg",
+      "full": "shots/2026-12-28-0621/aliciaracovolis-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "adamperlis-com",
+      "url": "https://adamperlis.com",
+      "hero": "shots/2026-12-28-0621/adamperlis-com-hero.jpg",
+      "full": "shots/2026-12-28-0621/adamperlis-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "nuevo-tokyo",
+      "url": "https://www.nuevo.tokyo",
+      "hero": "shots/2026-12-28-0621/nuevo-tokyo-hero.jpg",
+      "full": "shots/2026-12-28-0621/nuevo-tokyo-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "iaf-ie",
+      "url": "https://iaf.ie/",
+      "hero": "shots/2026-12-28-0621/iaf-ie-hero.jpg",
+      "full": "shots/2026-12-28-0621/iaf-ie-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "artem-vyraz-studio",
+      "url": "https://artem.vyraz.studio/",
+      "hero": "shots/2026-12-28-0621/artem-vyraz-studio-hero.jpg",
+      "full": "shots/2026-12-28-0621/artem-vyraz-studio-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
