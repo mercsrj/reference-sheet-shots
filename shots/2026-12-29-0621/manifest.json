@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-29-0621",
+  "items": [
+    {
+      "id": "pinnacl-co",
+      "url": "https://pinnacl.co/",
+      "hero": "shots/2026-12-29-0621/pinnacl-co-hero.jpg",
+      "full": "shots/2026-12-29-0621/pinnacl-co-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "dpr-com",
+      "url": "https://www.dpr.com/",
+      "hero": "shots/2026-12-29-0621/dpr-com-hero.jpg",
+      "full": "shots/2026-12-29-0621/dpr-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "enea-ch",
+      "url": "https://www.enea.ch/",
+      "hero": "shots/2026-12-29-0621/enea-ch-hero.jpg",
+      "full": "shots/2026-12-29-0621/enea-ch-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "studiohagenhall-com",
+      "url": "https://www.studiohagenhall.com/",
+      "hero": "shots/2026-12-29-0621/studiohagenhall-com-hero.jpg",
+      "full": "shots/2026-12-29-0621/studiohagenhall-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "vonder-ai",
+      "url": "https://www.vonder.ai/",
+      "hero": "shots/2026-12-29-0621/vonder-ai-hero.jpg",
+      "full": "shots/2026-12-29-0621/vonder-ai-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "thirtyknots-la",
+      "url": "https://thirtyknots.la/",
+      "hero": "shots/2026-12-29-0621/thirtyknots-la-hero.jpg",
+      "full": "shots/2026-12-29-0621/thirtyknots-la-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "proud-web-jp",
+      "url": "https://www.proud-web.jp/brand/",
+      "hero": "shots/2026-12-29-0621/proud-web-jp-hero.jpg",
+      "full": "shots/2026-12-29-0621/proud-web-jp-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "clevante-cz",
+      "url": "https://clevante.cz/",
+      "hero": "shots/2026-12-29-0621/clevante-cz-hero.jpg",
+      "full": "shots/2026-12-29-0621/clevante-cz-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
