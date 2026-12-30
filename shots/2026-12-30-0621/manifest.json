@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-30-0621",
+  "items": [
+    {
+      "id": "odparchitects-com",
+      "url": "https://www.odparchitects.com/",
+      "hero": "shots/2026-12-30-0621/odparchitects-com-hero.jpg",
+      "full": "shots/2026-12-30-0621/odparchitects-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "pfa-work",
+      "url": "https://pfa.work/",
+      "hero": "shots/2026-12-30-0621/pfa-work-hero.jpg",
+      "full": "shots/2026-12-30-0621/pfa-work-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "study-arch-com",
+      "url": "https://www.study-arch.com/",
+      "hero": "shots/2026-12-30-0621/study-arch-com-hero.jpg",
+      "full": "shots/2026-12-30-0621/study-arch-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "edadstudio-com",
+      "url": "https://edadstudio.com/",
+      "hero": "shots/2026-12-30-0621/edadstudio-com-hero.jpg",
+      "full": "shots/2026-12-30-0621/edadstudio-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "longbowmotors-com",
+      "url": "https://longbowmotors.com/",
+      "hero": "shots/2026-12-30-0621/longbowmotors-com-hero.jpg",
+      "full": "shots/2026-12-30-0621/longbowmotors-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "magazineligne-ca",
+      "url": "https://www.magazineligne.ca/",
+      "hero": "shots/2026-12-30-0621/magazineligne-ca-hero.jpg",
+      "full": "shots/2026-12-30-0621/magazineligne-ca-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "yinkailori-com",
+      "url": "https://yinkailori.com/",
+      "hero": "shots/2026-12-30-0621/yinkailori-com-hero.jpg",
+      "full": "shots/2026-12-30-0621/yinkailori-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "anneboysen-dk",
+      "url": "https://www.anneboysen.dk/",
+      "hero": "shots/2026-12-30-0621/anneboysen-dk-hero.jpg",
+      "full": "shots/2026-12-30-0621/anneboysen-dk-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
