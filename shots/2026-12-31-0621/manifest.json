@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-31-0621",
+  "items": [
+    {
+      "id": "stevenfett-com",
+      "url": "https://www.stevenfett.com/",
+      "hero": "shots/2026-12-31-0621/stevenfett-com-hero.jpg",
+      "full": "shots/2026-12-31-0621/stevenfett-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "id21-com-sg",
+      "url": "https://id21.com.sg/",
+      "hero": "shots/2026-12-31-0621/id21-com-sg-hero.jpg",
+      "full": "shots/2026-12-31-0621/id21-com-sg-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "urbanworks-co",
+      "url": "https://www.urbanworks.co",
+      "hero": "shots/2026-12-31-0621/urbanworks-co-hero.jpg",
+      "full": "shots/2026-12-31-0621/urbanworks-co-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "o-ps-com",
+      "url": "https://www.o-ps.com/",
+      "hero": "shots/2026-12-31-0621/o-ps-com-hero.jpg",
+      "full": "shots/2026-12-31-0621/o-ps-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "grumbleslaw-com",
+      "url": "https://www.grumbleslaw.com/",
+      "hero": "shots/2026-12-31-0621/grumbleslaw-com-hero.jpg",
+      "full": "shots/2026-12-31-0621/grumbleslaw-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "kznostudio-com",
+      "url": "https://kznostudio.com/en",
+      "hero": "shots/2026-12-31-0621/kznostudio-com-hero.jpg",
+      "full": "shots/2026-12-31-0621/kznostudio-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "vesperam-com",
+      "url": "https://vesperam.com/",
+      "hero": "shots/2026-12-31-0621/vesperam-com-hero.jpg",
+      "full": "shots/2026-12-31-0621/vesperam-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "atmospheraitaly-com",
+      "url": "https://www.atmospheraitaly.com",
+      "hero": "shots/2026-12-31-0621/atmospheraitaly-com-hero.jpg",
+      "full": "shots/2026-12-31-0621/atmospheraitaly-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
