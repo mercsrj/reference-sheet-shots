@@ -1,0 +1,77 @@
+{
+  "date": "2027-01-01-0621",
+  "items": [
+    {
+      "id": "burolandschap-be",
+      "url": "https://burolandschap.be/",
+      "hero": "shots/2027-01-01-0621/burolandschap-be-hero.jpg",
+      "full": "shots/2027-01-01-0621/burolandschap-be-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "archive-office-com",
+      "url": "https://archive-office.com/",
+      "hero": "shots/2027-01-01-0621/archive-office-com-hero.jpg",
+      "full": "shots/2027-01-01-0621/archive-office-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "plann-pt",
+      "url": "https://www.plann.pt/",
+      "hero": "shots/2027-01-01-0621/plann-pt-hero.jpg",
+      "full": "shots/2027-01-01-0621/plann-pt-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "lewisaqui-com",
+      "url": "https://www.lewisaqui.com/",
+      "hero": "shots/2027-01-01-0621/lewisaqui-com-hero.jpg",
+      "full": "shots/2027-01-01-0621/lewisaqui-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "surya-aditya-com",
+      "url": "https://surya-aditya.com/",
+      "hero": "shots/2027-01-01-0621/surya-aditya-com-hero.jpg",
+      "full": "shots/2027-01-01-0621/surya-aditya-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "therechabite-com-au",
+      "url": "https://www.therechabite.com.au/",
+      "hero": "shots/2027-01-01-0621/therechabite-com-au-hero.jpg",
+      "full": "shots/2027-01-01-0621/therechabite-com-au-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "snellingstudio-com",
+      "url": "https://www.snellingstudio.com/",
+      "hero": "shots/2027-01-01-0621/snellingstudio-com-hero.jpg",
+      "full": "shots/2027-01-01-0621/snellingstudio-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "ortneretc-com",
+      "url": "https://ortneretc.com/",
+      "hero": "shots/2027-01-01-0621/ortneretc-com-hero.jpg",
+      "full": "shots/2027-01-01-0621/ortneretc-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
