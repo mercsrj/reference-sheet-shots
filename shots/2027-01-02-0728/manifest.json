@@ -1,0 +1,14 @@
+{
+  "date": "2027-01-02-0728",
+  "items": [
+    {
+      "id": "assemblestudio-co-uk",
+      "url": "https://assemblestudio.co.uk/",
+      "hero": "shots/2027-01-02-0728/assemblestudio-co-uk-hero.jpg",
+      "full": "shots/2027-01-02-0728/assemblestudio-co-uk-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
