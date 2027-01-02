@@ -1,0 +1,78 @@
+{
+  "date": "2027-01-02-0621",
+  "items": [
+    {
+      "id": "lgedesignbuild-com",
+      "url": "https://www.lgedesignbuild.com/",
+      "hero": "shots/2027-01-02-0621/lgedesignbuild-com-hero.jpg",
+      "full": "shots/2027-01-02-0621/lgedesignbuild-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "deda-architects-com",
+      "url": "https://deda-architects.com/",
+      "hero": "shots/2027-01-02-0621/deda-architects-com-hero.jpg",
+      "full": "shots/2027-01-02-0621/deda-architects-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroRetries": 1,
+      "heroBlank": false
+    },
+    {
+      "id": "solisestudio-com",
+      "url": "https://solisestudio.com",
+      "hero": "shots/2027-01-02-0621/solisestudio-com-hero.jpg",
+      "full": "shots/2027-01-02-0621/solisestudio-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "sg-studio",
+      "url": "https://www.sg.studio/",
+      "hero": "shots/2027-01-02-0621/sg-studio-hero.jpg",
+      "full": "shots/2027-01-02-0621/sg-studio-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "lundqvistdallyn-studio",
+      "url": "https://www.lundqvistdallyn.studio/",
+      "hero": "shots/2027-01-02-0621/lundqvistdallyn-studio-hero.jpg",
+      "full": "shots/2027-01-02-0621/lundqvistdallyn-studio-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "michelangelus-studiogusto-com",
+      "url": "https://michelangelus.studiogusto.com/",
+      "hero": "shots/2027-01-02-0621/michelangelus-studiogusto-com-hero.jpg",
+      "full": "shots/2027-01-02-0621/michelangelus-studiogusto-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "dddhotel-jp",
+      "url": "https://dddhotel.jp/",
+      "hero": "shots/2027-01-02-0621/dddhotel-jp-hero.jpg",
+      "full": "shots/2027-01-02-0621/dddhotel-jp-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "bambootel-com",
+      "url": "https://www.bambootel.com/",
+      "hero": "shots/2027-01-02-0621/bambootel-com-hero.jpg",
+      "full": "shots/2027-01-02-0621/bambootel-com-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    }
+  ]
+}
