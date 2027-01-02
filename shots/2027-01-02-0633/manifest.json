@@ -1,0 +1,22 @@
+{
+  "date": "2027-01-02-0633",
+  "items": [
+    {
+      "id": "ej-architecture-fr",
+      "url": "https://ej-architecture.fr/",
+      "hero": "shots/2027-01-02-0633/ej-architecture-fr-hero.jpg",
+      "full": "shots/2027-01-02-0633/ej-architecture-fr-full.jpg",
+      "ok": true,
+      "error": null,
+      "heroBlank": false
+    },
+    {
+      "id": "stanzza-design",
+      "url": "https://stanzza.design/",
+      "hero": null,
+      "full": null,
+      "ok": false,
+      "error": "page.screenshot: Timeout 30000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n"
+    }
+  ]
+}
